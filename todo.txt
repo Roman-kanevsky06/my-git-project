@@ -1,3 +1,4 @@
--[]Создать репозиторий в GitHub
--[]Настроить удаленный доступ
--[]Отправить первый коммит
+[x] Create repository on GitHub
+[x] Launch deleted acces
+[x] Send first commit
+[] Create Pull Request
